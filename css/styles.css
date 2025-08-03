@@ -1,0 +1,71 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background: linear-gradient(to right, #008cdd 0%, #008cdd 20%, white 20%, white 80%, #008cdd 80%, #008cdd 100%);
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+.foto-perfil{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+section{
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+}
+ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+}
+table td{
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+input, textarea{
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button{
+    background-color: #00b5ad;
+    color: white;
+    cursor: pointer;
+    width: 150px;
+    margin: 10px auto;
+    padding: 10px;
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: #008cdd;
+    color: white;
+    margin-top: 10px;
+}
+.redes{
+    text-align: center;
+}
+.redes img{
+    margin: 0 10px;
+}
